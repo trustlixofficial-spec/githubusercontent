@@ -9,7 +9,7 @@
   <g filter="url(#blur)" opacity="0.55"><circle cx="120" cy="160" r="180" fill="#A8C58B"/><circle cx="975" cy="260" r="210" fill="#8DB5C2"/><circle cx="920" cy="1160" r="240" fill="#C9A776"/><circle cx="90" cy="1200" r="200" fill="#B5C9C0"/></g>
   <rect x="48" y="48" width="984" height="1254" rx="40" fill="#FFFFFF" fill-opacity="0.73" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2" filter="url(#shadow)"/>
   <circle cx="140" cy="132" r="48" fill="#FFFFFF" stroke="#193B38" stroke-width="3"/>
-  <image x="98" y="90" width="84" height="84" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)" xlink:href="https://raw.githubusercontent.com/trustlixofficial-spec/githubusercontent/main/airan-essence/posts/2026-12-12-rainy-cafe-portrait/airan-logo.jpg"/>
+  <image x="98" y="90" width="84" height="84" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)" xlink:href="https://raw.githubusercontent.com/trustlixofficial-spec/githubusercontent/main/airan-essence/posts/2026-12-12-rainy-cafe-portrait/airan-logo-attached.png"/>
   <text x="210" y="125" fill="#193B38" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="3">AIRAN ESSENCE</text>
   <text x="210" y="163" fill="#6A7D68" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">CREATE THIS LOOK WITH AI</text>
   <line x1="92" y1="220" x2="988" y2="220" stroke="#9BAD83" stroke-width="2"/>
