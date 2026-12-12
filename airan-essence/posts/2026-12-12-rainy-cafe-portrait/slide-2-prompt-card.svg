@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#F5F1E9"/>
+  <rect x="54" y="54" width="972" height="1242" rx="28" fill="#102D2A"/>
+  <circle cx="930" cy="145" r="64" fill="#B9C98B" opacity="0.95"/>
+  <text x="92" y="132" fill="#F5F1E9" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4">AIRAN ESSENCE</text>
+  <text x="92" y="192" fill="#B9C98B" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2">CREATE THIS LOOK WITH AI</text>
+  <line x1="92" y1="235" x2="988" y2="235" stroke="#B9C98B" stroke-width="2" opacity="0.6"/>
+  <text x="92" y="300" fill="#F5F1E9" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Rainy Café Portrait</text>
+  <text x="92" y="356" fill="#B9C98B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="3">AI IMAGE PROMPT</text>
+  <foreignObject x="92" y="390" width="896" height="760">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial,Helvetica,sans-serif;color:#F5F1E9;font-size:24px;line-height:1.42;">
+      Create a premium cinematic editorial portrait of a young South Asian woman beside a rain-speckled café window at blue hour. She wears a deep emerald silk sari with a modern minimal drape and delicate gold earrings, holding a small clear glass cup of chai. Calm, thoughtful expression, looking slightly past the camera. Warm amber café light on one side of her face, cool rainy city light behind her, rich reflections and soft bokeh. Intimate modern café interior, blurred city lights and umbrellas outside. Photorealistic editorial photography, premium magazine look, realistic skin texture, subtle film grain, natural anatomy and hands. Vertical 4:5 medium portrait from the waist up, subject slightly right of centre, strong visual depth, no text overlay. Colour palette: emerald green, warm amber, midnight blue and soft cream. Avoid text, captions, watermarks, logos, extra people, distorted faces, extra fingers, malformed hands, plastic skin, over-smoothed retouching and low resolution.
+    </div>
+  </foreignObject>
+  <line x1="92" y1="1190" x2="988" y2="1190" stroke="#B9C98B" stroke-width="2" opacity="0.6"/>
+  <text x="92" y="1240" fill="#F5F1E9" font-family="Arial, Helvetica, sans-serif" font-size="20">Copy the prompt. Make it yours.</text>
+  <text x="92" y="1275" fill="#B9C98B" font-family="Arial, Helvetica, sans-serif" font-size="20">@findaiprompt</text>
+</svg>
